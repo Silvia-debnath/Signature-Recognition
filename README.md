@@ -21,23 +21,5 @@ We got the dataset from [ICDAR 2009 Signature Verification Competition (SigComp2
 - Numpy
 - Tensorflow
 
-## Contributors
-
-<table>
-    <tr>
-        <td align="center">
-            <a href="https://github.com/gnbaron">
-                <img src="https://avatars.githubusercontent.com/u/4841110?v=3" width="100px;" alt="Guilherme's avatar" /><br />
-                <sub><b>Guilherme Baron</b></sub>
-            </a>
-        </td>
-        <td align="center">
-            <a href="https://github.com/anisiomqs">
-                <img src="https://avatars.githubusercontent.com/u/7771541?v=3" width="100px;" alt="Anisio's " /><br />
-                <sub><b>Anisio Marques Junior</b></sub>
-            </a>
-        </td>        
-    </tr>
-</table>
 
 
